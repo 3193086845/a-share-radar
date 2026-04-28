@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 import time
 
 # ----- 安全读取智谱 Key（不要修改）-----
-ZHIPU_API_KEY = st.secrets["ZHIPU_API_KEY"]
+ZHIPU_API_KEY = st.secrets["a301503454f545ab98eb86ec5b9003c0.MggfCO0jgUQGKR5Z"]
 
 st.set_page_config(page_title="A股利好雷达", layout="wide")
 st.title("📡 A股利好新闻智能雷达")
